@@ -1,0 +1,24 @@
+name: CICD
+on: workflow_dispatch
+
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: clone code
+        run: echo "code clone complete..!"
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: build-code
+        run: echo "Build Complete..!"
+  test:
+    runs-on: macos-latest
+    steps:
+      - name: 
+        run: echo "Test Complete..!"
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: deploy
+        run: echo "App Deployed Successfully....!!!"
