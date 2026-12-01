@@ -13,7 +13,7 @@ jobs:
       - name: build-code
         run: echo "Build Complete..!"
   test:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     steps:
       - name: 
         run: echo "Test Complete..!"
