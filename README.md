@@ -1,7 +1,7 @@
 # Github actions practice 
 
-#Concepts 
+## Concepts 
 
-#1 Workflows
+## 1 Workflows
 
 #need to create folder `.github/workflows`
