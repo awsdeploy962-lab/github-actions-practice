@@ -8,16 +8,19 @@ jobs:
       - name: clone code
         run: echo "code clone complete..!"
   build:
+    needs: [code]
     runs-on: ubuntu-latest
     steps:
       - name: build-code
         run: echo "Build Complete..!"
   test:
+    needs: build
     runs-on: ubuntu-latest
     steps:
       - name: 
         run: echo "Test Complete..!"
   deploy:
+    needs: test
     runs-on: ubuntu-latest
     steps:
       - name: deploy
